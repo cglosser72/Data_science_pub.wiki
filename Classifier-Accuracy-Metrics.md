@@ -1,36 +1,41 @@
 # Classifier Accuracy Metrics
 ## Representing the Model
-We will represent the model performance for a binary classifier pictorially using a diagram that is reminiscent of a Venn diagram.  The population consists of positive cases P and negative cases N.  The model identifies a subset of the population as model positive, which is represented by those cases inside of a circle:
+We will represent the model performance for a binary classifier pictorially using a diagram that is reminiscent of a Venn diagram.  The population consists of positive cases $P$ and negative cases $N$.  The model identifies a subset of the population as model positive, which is represented by those cases inside of a circle:
 
 The tabular version of this is the confusion matrix:
-Fig2
+
 If the model were perfect, the off-diagonal elements of this matrix would be 0 and the diagonal elements would match frequencies in the population exactly.  In practice, we would like to minimize the off-diagonal elements as much as possible.
+
 While we can’t eliminate confusion entirely, it is certainly possible to prioritize the confusion cases based on stakeholder goals.  For instance, a model that is trying to detect skin cancer early from pictures would probably prioritize eliminating as many false negatives as possible, whereas a fraud detection model might want to prioritize eliminating false negatives.
 ## Precision
 Precision is the percentage of model positives to population positives
-Fig3
+
 A model that minimizes false positives will have an accuracy that is close to 100%.  Examples of models that would want a high accuracy are:
-•	Pregnancy Tests
-•	A model that matches suspect fingerprints to a database
+* Pregnancy Tests
+* A model that matches suspect fingerprints to a database
 ## Recall (Sensitivity)
 Recall is the ratio of true positives to population positives.
 R = Tp/(Tp+Fn)
 Fig4
 A model with high recall minimizes false negatives. Typically we want high recall in situations where inaction could have large negative consequences.  Examples of models in which you would want high recall are:
-•	A test for cancer or a rare disease
-•	Fraud detection
+* A test for cancer or a rare disease
+* Fraud detection
 
 ## Specificity
 Specificity is the percentage of model negatives to true negatives. 
 S = Tn/(Fp+Tn) 
 Fig 5
 These are models that need to be certain of a negative result.
-•	A test for a highly communicable disease used as a public screen (e.g. COVID shutdown)
-•	Household threat detection, such as a radon monitor or a fire alarm
+* A test for a highly communicable disease used as a public screen (e.g. COVID shutdown)
+* Household threat detection, such as a radon monitor or a fire alarm
 ## F Scores
 No model is a perfect representation of reality.   Therefore, optimizing one metric will typically result in the reduction in the performance of the other metrics listed here.  However it may be tree that the model needs to strike a balance between two or more performance metrics.  F scores an attempt to do this with precision and recall.
-The F1 score of a model is defined to be the harmonic mean of the model’s precision and recall:
-1/F1 = ½ (1/R+1/P)
-The more general case weights the recall contribution by a positive factor :
-1/F = 1/(1+) (/R+1/P)
-Usually the intended purpose of the model must be carefully considered when choosing to a weight for the F.  
+The F_1 score of a model is defined to be the harmonic mean of the model’s precision and recall:
+
+$$\frac{1}{F_1} = \frac{1}{2} \left(\frac{1}{R}+\frac{1}{P}\right)$$
+
+The more general case weights the recall contribution by a positive factor $\beta$:
+
+$$1/F_\beta = 1/(1+\beta^2) (\beta^2/R+1/P)$$ 
+
+Usually the intended purpose of the model must be carefully considered when choosing to a weight for the F_\beta.  
