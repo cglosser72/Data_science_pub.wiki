@@ -16,6 +16,8 @@ Precision is the percentage of model positives to population positives
 
 $$P = \frac{T_P}{T_P+F_P}$$
 
+![Confusion Matrix](https://github.com/cglosser72/Data_science_pub/blob/main/class_accuracy/Fig3.png)
+
 A model that minimizes false positives will have an accuracy that is close to 100%.  Examples of models that would want a high accuracy are:
 * Pregnancy Tests
 * A model that matches suspect fingerprints to a database
@@ -24,7 +26,8 @@ Recall is the ratio of true positives to population positives.
 
 $$R = \frac{T_P}{T_P+F_N}$$
 
-Fig4
+![Confusion Matrix](https://github.com/cglosser72/Data_science_pub/blob/main/class_accuracy/Fig4.png)
+
 A model with high recall minimizes false negatives. Typically we want high recall in situations where inaction could have large negative consequences.  Examples of models in which you would want high recall are:
 * A test for cancer or a rare disease
 * Fraud detection
@@ -34,7 +37,8 @@ Specificity is the percentage of model negatives to true negatives.
 
 $$S = \frac{T_N}{F_P+T_N} $$
 
-Fig 5
+![Confusion Matrix](https://github.com/cglosser72/Data_science_pub/blob/main/class_accuracy/Fig5.png)
+
 These are models that need to be certain of a negative result.
 * A test for a highly communicable disease used as a public screen (e.g. COVID shutdown)
 * Household threat detection, such as a radon monitor or a fire alarm
