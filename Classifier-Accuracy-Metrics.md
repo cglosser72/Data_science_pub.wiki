@@ -44,4 +44,4 @@ The more general case weights the recall contribution by a positive factor $\bet
 
 $$\frac{1}{F_\beta} = \frac{1}{1+\beta^2} \left(\frac{\beta^2}{R}+\frac{1}{P}\right)$$ 
 
-Usually the intended purpose of the model must be carefully considered when choosing to a weight for the $F_\beta$.  
+Usually the intended purpose of the model must be carefully considered when choosing a weight for the $F_\beta$.  
