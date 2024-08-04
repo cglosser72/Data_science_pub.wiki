@@ -6,6 +6,8 @@ We will represent the model performance for a binary classifier pictorially usin
 
 The tabular version of this is the confusion matrix:
 
+![Confusion Matrix](https://github.com/cglosser72/Data_science_pub/blob/main/class_accuracy/Fig2.png)
+
 If the model were perfect, the off-diagonal elements of this matrix would be 0 and the diagonal elements would match frequencies in the population exactly.  In practice, we would like to minimize the off-diagonal elements as much as possible.
 
 While we can’t eliminate confusion entirely, it is certainly possible to prioritize the confusion cases based on stakeholder goals.  For instance, a model that is trying to detect skin cancer early from pictures would probably prioritize eliminating as many false negatives as possible, whereas a fraud detection model might want to prioritize eliminating false negatives.
