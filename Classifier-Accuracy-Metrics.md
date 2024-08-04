@@ -2,6 +2,8 @@
 ## Representing the Model
 We will represent the model performance for a binary classifier pictorially using a diagram that is reminiscent of a Venn diagram.  The population consists of positive cases $P$ and negative cases $N$.  The model identifies a subset of the population as model positive, which is represented by those cases inside of a circle:
 
+![Classifier Confusion Metrics](https://github.com/cglosser72/Data_science_pub/blob/main/class_accuracy/Fig1.png)
+
 The tabular version of this is the confusion matrix:
 
 If the model were perfect, the off-diagonal elements of this matrix would be 0 and the diagonal elements would match frequencies in the population exactly.  In practice, we would like to minimize the off-diagonal elements as much as possible.
