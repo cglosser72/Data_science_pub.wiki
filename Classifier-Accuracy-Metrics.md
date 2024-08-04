@@ -10,12 +10,16 @@ While we can’t eliminate confusion entirely, it is certainly possible to prior
 ## Precision
 Precision is the percentage of model positives to population positives
 
+$$P = \frac{T_P}{T_P+F_P}$$
+
 A model that minimizes false positives will have an accuracy that is close to 100%.  Examples of models that would want a high accuracy are:
 * Pregnancy Tests
 * A model that matches suspect fingerprints to a database
 ## Recall (Sensitivity)
 Recall is the ratio of true positives to population positives.
-R = Tp/(Tp+Fn)
+
+$$R = \frac{T_P}{T_P+F_N}$$
+
 Fig4
 A model with high recall minimizes false negatives. Typically we want high recall in situations where inaction could have large negative consequences.  Examples of models in which you would want high recall are:
 * A test for cancer or a rare disease
@@ -23,19 +27,21 @@ A model with high recall minimizes false negatives. Typically we want high recal
 
 ## Specificity
 Specificity is the percentage of model negatives to true negatives. 
-S = Tn/(Fp+Tn) 
+
+$$S = \frac{T_N}{F_P+T_N} $$
+
 Fig 5
 These are models that need to be certain of a negative result.
 * A test for a highly communicable disease used as a public screen (e.g. COVID shutdown)
 * Household threat detection, such as a radon monitor or a fire alarm
-## F Scores
-No model is a perfect representation of reality.   Therefore, optimizing one metric will typically result in the reduction in the performance of the other metrics listed here.  However it may be tree that the model needs to strike a balance between two or more performance metrics.  F scores an attempt to do this with precision and recall.
-The F_1 score of a model is defined to be the harmonic mean of the model’s precision and recall:
+## $F$ Scores
+No model is a perfect representation of reality.   Therefore, optimizing one metric will typically result in the reduction in the performance of the other metrics listed here.  However it may be tree that the model needs to strike a balance between two or more performance metrics.  $F$ scores an attempt to do this with precision and recall.
+The $F_1$ score of a model is defined to be the harmonic mean of the model’s precision and recall:
 
 $$\frac{1}{F_1} = \frac{1}{2} \left(\frac{1}{R}+\frac{1}{P}\right)$$
 
 The more general case weights the recall contribution by a positive factor $\beta$:
 
-$$1/F_\beta = 1/(1+\beta^2) (\beta^2/R+1/P)$$ 
+$$\frac{1}{F_\beta} = \frac{1}{1+\beta^2} \left(\frac{\beta^2}{R}+\frac{1}{P}\right)$$ 
 
-Usually the intended purpose of the model must be carefully considered when choosing to a weight for the F_\beta.  
+Usually the intended purpose of the model must be carefully considered when choosing to a weight for the $F_\beta$.  
