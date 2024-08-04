@@ -42,7 +42,7 @@ $$S = \frac{T_N}{F_P+T_N} $$
 These are models that need to be certain of a negative result.
 * A test for a highly communicable disease used as a public screen (e.g. COVID shutdown)
 * Household threat detection, such as a radon monitor or a fire alarm
-## $F$ Scores
+## F Scores
 No model is a perfect representation of reality.   Therefore, optimizing one metric will typically result in the reduction in the performance of the other metrics listed here.  However it may be tree that the model needs to strike a balance between two or more performance metrics.  $F$ scores an attempt to do this with precision and recall.
 The $F_1$ score of a model is defined to be the harmonic mean of the model’s precision and recall:
 
