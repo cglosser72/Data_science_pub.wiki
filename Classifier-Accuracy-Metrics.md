@@ -54,4 +54,4 @@ The more general case weights the recall contribution by a positive factor $\bet
 
 $$\frac{1}{F_\beta} = \frac{1}{1+\beta^2} \left(\frac{\beta^2}{R}+\frac{1}{P}\right)$$ 
 
-Usually the intended purpose of the model must be carefully considered when choosing a weight for the $F_\beta$.  
+This is the standard formula for weighted F scores (if you want to think in terms of a weighted average, you can think of the coefficients $R$ and $P$ as weights.  However, since it is the harmonic mean, be careful in assigning any intuitive value to these weights).  Usually the intended purpose of the model must be carefully considered when choosing a weight for the $F_\beta$.  
