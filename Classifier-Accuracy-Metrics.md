@@ -48,6 +48,8 @@ The $F_1$ score of a model is defined to be the harmonic mean of the model’s p
 
 $$\frac{1}{F_1} = \frac{1}{2} \left(\frac{1}{R}+\frac{1}{P}\right)$$
 
+The reason why we choose the harmonic mean is because the difference between the precision and the recall occurs in the denominator (e.g. TP is the same for both but we replace the false positives in the formula for precision with false negatives to create the formula for recall).
+
 The more general case weights the recall contribution by a positive factor $\beta$:
 
 $$\frac{1}{F_\beta} = \frac{1}{1+\beta^2} \left(\frac{\beta^2}{R}+\frac{1}{P}\right)$$ 
